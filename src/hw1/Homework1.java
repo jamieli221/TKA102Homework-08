@@ -1,6 +1,6 @@
 package hw1;
 
-public class HorkWork1 {
+public class Homework1 {
 	public static void main(String[] args){
 		//和與積
 		int a=12;
@@ -17,18 +17,14 @@ public class HorkWork1 {
 		System.out.println("=======================");
 		
 		//256559	秒為幾天 day/hour/minute/second
-//		double seconds=256559;
-//		double minutes=seconds/60%60;
-//		double hours=minutes%60;
-//		int day=24;
-//		double Minute=second/minutes;
-//		double Hour=second%minutes;
-//		double 
-//		
+		int ts=256559;
+		int s=ts%60;
+		int m=ts/60%60;
+		int h=ts/60/60%24;
+		int d=ts/60/60/24;
 		
-//		System.out.println((int)minutes+"分");
-//		System.out.println(hours);
-//		
+		System.out.println(d+"days"+h+"hour"+m+"minutes"+s+"seconds");
+		
 		System.out.println("=======================");
 		//圓周率
 		double pi=3.1415;  //圓周率

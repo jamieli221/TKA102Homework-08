@@ -58,11 +58,10 @@ public class HomeWork2 {
 		System.out.println("=====英文結果輸出=====");
 		
 		for (int ii=0;ii<=6;ii++){
-			char k='A';
-			char c=k;
+			char a='A';
 					
 			for (int j=0; j<=ii;j++){
-				System.out.print(c);
+				System.out.print(a);
 			}
 			System.out.println();
 		}
@@ -107,10 +106,9 @@ public class HomeWork2 {
 
 		
 			int sum1 = 0;   
-	        int count;
-	        for (count = 1; count <= 10; count++) 
-	              sum1 += count;  //sum=sum=count
-	        System.out.println(count);
+	        for (int count = 1; count <= 10; count++) 
+	              sum1 += count;  //sum=sum+count
+	        System.out.println(sum1);
 		
 
 		
